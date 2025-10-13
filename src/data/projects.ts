@@ -1,0 +1,83 @@
+import { Project } from '@/types';
+import { Locale } from '@/lib/translations';
+
+export const projectsData: Record<Locale, Project[]> = {
+  es: [
+    {
+      id: 'fitness-platform',
+      title: 'Liga Fitness - Plataforma de Fitness Gamificada',
+      description: 'Plataforma web de fitness gamificada con sistema RPG, módulo de meditación, sistema nutricional con IA, entrenamientos y seguimiento corporal. +10k usuarios activos.',
+      image: '/projects/ligafitness.png',
+      technologies: ['Next.js 15', 'Supabase', 'Gemini', 'TypeScript'],
+      liveUrl: 'https://recomposition-corporal-league.vercel.app/arena',
+      featured: true,
+    },
+    {
+      id: 'ploot-ai',
+      title: 'Ploot.ai | Redactalo.ai - Plataforma de Contenido con IA',
+      description: 'Plataforma de generación de contenido con IA. Extensión de Chrome para métricas de LinkedIn, APIs escalables con Prisma y PostgreSQL, servicios AWS para automatización. +5k usuarios.',
+      image: '/projects/plootai.png',
+      technologies: ['Next.js', 'JavaScript', 'Prisma', 'PostgreSQL', 'AWS', 'Sanity', 'Stripe'],
+      liveUrl: 'https://ploot.ai',
+      featured: true,
+    },
+    {
+      id: 'ccse-trainer',
+      title: 'CCSE Trainer - Aplicación Web Progresiva',
+      description: 'PWA para preparación del examen CCSE con +300 preguntas, 3 modos de estudio, generación de PDFs y funcionalidad offline completa. 100% gratuito y de código abierto.',
+      image: '/projects/ccsetrainer.png',
+      technologies: ['Next.js 15', 'React 19', 'TypeScript', 'Tailwind CSS', 'Zustand', 'PWA'],
+      githubUrl: 'https://github.com/JeanCharlie/CCSE-Trainer',
+      liveUrl: 'https://ccs-trainer.vercel.app',
+      featured: true,
+    },
+    {
+      id: 'biomas-vet',
+      title: 'Biomas - Plataforma de Gestión Veterinaria',
+      description: 'Plataforma web para gestión veterinaria con React, Next.js y NestJS. Arquitectura modular con GraphQL, contenedores Docker y almacenamiento en la nube. +75% eficiencia operativa.',
+      image: '/projects/biomasweb.png',
+      technologies: ['React', 'Next.js', 'NestJS', 'GraphQL', 'TypeORM', 'Docker', 'MinIO'],
+      liveUrl: 'https://biomasweb.com/',
+      featured: true,
+    },
+  ],
+  en: [
+    {
+      id: 'fitness-platform',
+      title: 'Liga Fitness - Gamified Fitness Platform',
+      description: 'Gamified fitness web platform with RPG system, meditation module, AI-powered nutrition system, workouts and body tracking. +10k active users.',
+      image: '/projects/ligafitness.png',
+      technologies: ['Next.js 15', 'Supabase', 'Gemini', 'TypeScript'],
+      liveUrl: 'https://recomposition-corporal-league.vercel.app/arena',
+      featured: true,
+    },
+    {
+      id: 'ploot-ai',
+      title: 'Ploot.ai | Redactalo.ai - AI Content Platform',
+      description: 'AI-powered content generation platform. Chrome extension for LinkedIn metrics, scalable APIs with Prisma and PostgreSQL, AWS services for automation. +5k users.',
+      image: '/projects/plootai.png',
+      technologies: ['Next.js', 'JavaScript', 'Prisma', 'PostgreSQL', 'AWS', 'Sanity', 'Stripe'],
+      liveUrl: 'https://ploot.ai',
+      featured: true,
+    },
+    {
+      id: 'ccse-trainer',
+      title: 'CCSE Trainer - Progressive Web Application',
+      description: 'PWA for CCSE exam preparation with +300 questions, 3 study modes, PDF generation and complete offline functionality. 100% free and open source.',
+      image: '/projects/ccsetrainer.png',
+      technologies: ['Next.js 15', 'React 19', 'TypeScript', 'Tailwind CSS', 'Zustand', 'PWA'],
+      githubUrl: 'https://github.com/JeanCharlie/CCSE-Trainer',
+      liveUrl: 'https://ccs-trainer.vercel.app',
+      featured: true,
+    },
+    {
+      id: 'biomas-vet',
+      title: 'Biomas - Veterinary Management Platform',
+      description: 'Web platform for veterinary management with React, Next.js and NestJS. Modular architecture with GraphQL, Docker containers and cloud storage. +75% operational efficiency.',
+      image: '/projects/biomasweb.png',
+      technologies: ['React', 'Next.js', 'NestJS', 'GraphQL', 'TypeORM', 'Docker', 'MinIO'],
+      liveUrl: 'https://biomasweb.com/',
+      featured: true,
+    },
+  ],
+};
