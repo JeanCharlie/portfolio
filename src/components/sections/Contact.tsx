@@ -25,8 +25,6 @@ const INITIAL_FORM_DATA: FormData = {
   message: '',
 };
 
-const FORM_SUBMISSION_DELAY = 2000; // 2 seconds
-
 export function Contact() {
   const { t } = useTranslations();
   const [formData, setFormData] = useState<FormData>(INITIAL_FORM_DATA);
@@ -47,8 +45,17 @@ export function Contact() {
     setSubmitStatus('idle');
 
     try {
-      // Simulate form submission
-      await new Promise(resolve => setTimeout(resolve, FORM_SUBMISSION_DELAY));
+      // Construir el enlace mailto con los datos del formulario
+      const mailtoLink = `mailto:romerojk14@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(
+        `Nombre: ${formData.name}\nEmail: ${formData.email}\n\nMensaje:\n${formData.message}`
+      )}`;
+      
+      // Abrir el cliente de correo del usuario
+      window.location.href = mailtoLink;
+      
+      // Esperar un momento para que el usuario vea que se está procesando
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      
       setSubmitStatus('success');
       setFormData(INITIAL_FORM_DATA);
     } catch {
@@ -56,7 +63,7 @@ export function Contact() {
     } finally {
       setIsSubmitting(false);
     }
-  }, []);
+  }, [formData]);
 
   return (
     <Section id="contact" background="muted">

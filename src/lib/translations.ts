@@ -95,9 +95,9 @@ export const translations: Record<Locale, TranslationKeys> = {
       message: 'Mensaje',
       messagePlaceholder: 'Tu mensaje',
       send: 'Enviar mensaje',
-      sending: 'Enviando...',
-      success: '¡Mensaje enviado correctamente!',
-      error: 'Error al enviar el mensaje. Inténtalo de nuevo.'
+      sending: 'Abriendo correo...',
+      success: '¡Se abrió tu cliente de correo! Envía el mensaje para completar.',
+      error: 'Error al abrir el correo. Por favor, intenta de nuevo.'
     },
     footer: {
       rights: 'Todos los derechos reservados.'
@@ -152,9 +152,9 @@ export const translations: Record<Locale, TranslationKeys> = {
       message: 'Message',
       messagePlaceholder: 'Your message',
       send: 'Send message',
-      sending: 'Sending...',
-      success: 'Message sent successfully!',
-      error: 'Error sending message. Please try again.'
+      sending: 'Opening email...',
+      success: 'Your email client has been opened! Send the message to complete.',
+      error: 'Error opening email. Please try again.'
     },
     footer: {
       rights: 'All rights reserved.'
