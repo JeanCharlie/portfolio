@@ -67,7 +67,7 @@ export const projectsData: Record<Locale, Project[]> = {
       image: '/projects/ccsetrainer.png',
       technologies: ['Next.js 15', 'React 19', 'TypeScript', 'Tailwind CSS', 'Zustand', 'PWA'],
       githubUrl: 'https://github.com/JeanCharlie/CCSE-Trainer',
-      liveUrl: 'https://ccs-trainer.vercel.app',
+      liveUrl: 'https://ccse-trainer.vercel.app/',
       featured: true,
     },
     {
