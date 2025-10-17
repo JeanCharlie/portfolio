@@ -37,7 +37,7 @@ export function Hero() {
           >
             <div className="w-24 h-24 rounded-full overflow-hidden shadow-lg">
               <Image
-                src="/images/avatar.jpeg"
+                src="/images/avatar.png"
                 alt={AVATAR_ALT}
                 width={96}
                 height={96}
@@ -102,7 +102,7 @@ export function Hero() {
           >
             <div className="w-64 h-80 rounded-2xl overflow-hidden shadow-lg">
               <Image
-                src="/images/avatar.jpeg"
+                src="/images/avatar.png"
                 alt={AVATAR_ALT}
                 width={256}
                 height={320}
